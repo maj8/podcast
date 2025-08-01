@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audio Poster Description</title>
+</head>
+<body>
+  <h1>Audio Description</h1>
+  <audio controls autoplay>
+    <source src="https://www.dropbox.com/scl/fi/pb40o2y57vafvi3cyzsdq/Tab_-_Sake_Bomb_-feat._Jade_Gritty_-amp-_Aurc.mp3?rlkey=g6v8fulqeurjoxb2hp9wluwjy&dl=0" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</body>
+</html>
